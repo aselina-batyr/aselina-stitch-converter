@@ -1,16 +1,18 @@
 # Aselina Stitch Converter
 
-**[Open the converter](https://aselina-stitch-converter.imaselina.chatgpt.site/) · [Русский](#русский) · [Қазақша](#қазақша) · [User guide](GUIDE.md) · [Release notes](CHANGELOG.md)**
+**[Open the converter](https://aselina-stitch-converter.imaselina.chatgpt.site/?lang=en) · [Русский](#русский) · [Қазақша](#қазақша) · [User guide](GUIDE.md) · [Release notes](CHANGELOG.md)**
 
 Convert finished machine embroidery designs between **PES, PEC, DST, JEF and EXP** in your browser. Play through the stitches, inspect a tight turn and check the order of thread changes before you export. The converter processes files on your device. It needs no account or external runtime and runs offline from a single HTML file.
 
-![Qanat in the English preview with its stitch sequence, thread palette and five export formats](docs/converter.jpg)
+[![Aselina Stitch Converter with Alaqai and friends](https://aselina-stitch-converter.imaselina.chatgpt.site/preview-alaqai.jpg)](https://aselina-stitch-converter.imaselina.chatgpt.site/?lang=en)
 
 ## Try a conversion
 
-1. Open the [web app](https://aselina-stitch-converter.imaselina.chatgpt.site/) or download this repository, extract it and open `index.html`. Choose **EN**.
-2. Start with **Qanat**, the included JEF example. Choose **PES** and download a copy.
-3. Reopen the copy. Look for **95.6 × 95.6 mm**, **8,064 stitches** and **five thread blocks**. For your own design, check the hoop, thread shades, trims and stops in your machine software. Test on a scrap of the same fabric.
+1. [Open Alaqai in the web app](https://aselina-stitch-converter.imaselina.chatgpt.site/?lang=en#alaqai) and play the stitch sequence. Toggle **Show appliqué fabric** to see where the fabric goes. The fabric preview adds no stitches.
+2. Select **PES** and download a copy. Reopen it with **Open embroidery file**. Look for **90 × 153.8 mm**, **7,725 stitches** and **16 thread blocks**.
+3. [See the independent file checks](https://aselina-stitch-converter.imaselina.chatgpt.site/alaqai-checks.txt). Check the hoop, thread shades, trims and stops in your machine software. Test on a scrap of the same fabric.
+
+The hosted sample is a single turquoise dinosaur by Aselina Batyr, free for practice. The cover features all four friends. The logo, illustration and Alaqai design remain © Aselina Batyr and are separate from the MIT release. For the unbranded offline version, open `index.html` in this repository. It includes a synthetic test pattern.
 
 The converter works with finished stitches. It does not digitize photos, resize a design or recreate editable drawing objects.
 
@@ -20,25 +22,24 @@ The converter works with finished stitches. It does not digitize photos, resize 
 
 Получили JEF, а машина читает PES? Откройте готовую вышивку, посмотрите порядок смены нитей и выберите нужный формат. В разделе **«Проверка проколов»** можно найти конкретный короткий стежок и увидеть номер блока. Программа работает на вашем устройстве и сохраняет результат отдельным файлом.
 
-Для первой пробы скачайте Qanat в PES. Откройте полученную копию и сравните размеры, число стежков и блоков. Перед вышивкой на изделии проверьте цвета, остановки и обрезки в программе машины. Сначала вышейте образец на лоскуте.
+[Откройте пример «Алақай»](https://aselina-stitch-converter.imaselina.chatgpt.site/#alaqai) и скачайте PES. Бирюзовый динозаврик доступен бесплатно для тренировки. Все четверо вместе показаны на обложке. Откройте полученную копию и сравните размеры, число стежков и блоков. Перед вышивкой на изделии проверьте цвета, остановки и обрезки в программе машины. Сначала вышейте образец на лоскуте.
 
 ## Қазақша
 
-[Тегін конвертерді ашу](https://aselina-stitch-converter.imaselina.chatgpt.site/) · [Қадамдық нұсқаулық](GUIDE.md#қазақша)
+[Тегін конвертерді ашу](https://aselina-stitch-converter.imaselina.chatgpt.site/?lang=kk) · [Қадамдық нұсқаулық](GUIDE.md#қазақша)
 
 Қолыңызда JEF файлы бар, ал машинаңыз PES пішімін оқи ма? **ҚАЗ** түймесін басып, дайын кесте файлын ашыңыз. Кестенің қалай тігілетінін көріп, жіптердің ауысу ретін тексеріңіз. **«Ине іздерін тексеру»** бөлімінен қысқа тігістерді тауып, олардың қай топқа жататынын көре аласыз. Файл өз құрылғыңызда өңделеді. Нәтижесі бөлек сақталады.
 
-Алдымен Qanat үлгісін PES пішімінде жүктеп алыңыз. Көшірмені қайта ашып, өлшемін, тігістер мен жіп топтарының санын салыстырыңыз. Машина бағдарламасында түстерді, тоқтайтын тұстарын және жіптің қиылуын тексеріңіз. Әуелі мата қиындысына кестелеп көріңіз.
+[«Алақай» үлгісін ашып](https://aselina-stitch-converter.imaselina.chatgpt.site/?lang=kk#alaqai), PES пішімінде жүктеп алыңыз. Көгілдір динозавр үлгісін жаттығу үшін тегін қолдануға болады. Мұқабада төрт динозавр бейнеленген. Көшірмені қайта ашып, өлшемін, тігістер мен жіп топтарының санын салыстырыңыз. Машина бағдарламасында түстерді, тоқтайтын тұстарын және жіптің қиылуын тексеріңіз. Әуелі мата қиындысына кестелеп көріңіз.
 
 <details>
 <summary>Mobile views · На телефоне · Телефонда</summary>
 
 <p>
-<img src="docs/mobile-kk.jpg" width="270" alt="Qanat үлгісі және пішімді таңдау" />
-<img src="docs/inspection-ru.jpg" width="270" alt="Проверка проколов на примере Qanat" />
+<img src="https://aselina-stitch-converter.imaselina.chatgpt.site/preview-kk.jpg" width="270" alt="Алақай үлгісі және пішімді таңдау" />
 </p>
 
-These browser screenshots show a narrow layout at 390 CSS pixels.
+The Kazakh interface in a 390 CSS pixel browser viewport.
 
 </details>
 
@@ -46,7 +47,7 @@ These browser screenshots show a narrow layout at 390 CSS pixels.
 
 In version 1.1, expand **Check stitch lengths** below the design. Peach markers indicate consecutive punctures closer than 0.4 mm, blue markers show distances over 6 mm. Jumps, trims and thread changes interrupt the measurement. Violet markers show repeated punctures. Choose a category to inspect each stitch number, length and block. These cutoffs are inspection preferences, not machine limits. Intentional tie-offs can be very short. No stitches are removed. Markers can overlap at low magnification. Next and Previous visit each item.
 
-The hosted edition shows the Aselina Stitch brand mark separately. The source archive contains no editor assets, private designs or credentials.
+The source archive contains the standalone converter, its synthetic test pattern, documentation and tests.
 
 ## Format support
 
